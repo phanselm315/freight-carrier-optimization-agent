@@ -1,0 +1,81 @@
+{
+  "_about": "Pre-generated carrier negotiation talking points for the MidCon Plastics scorecard. Keeps mock mode model-free; regenerate with `python src/playbook.py --rebuild` and a model key in the environment.",
+  "model": "claude-sonnet-4-6",
+  "talking_points": {
+    "Dedicated Dispatch Co": [
+      "Your single largest expedited carrier - make it the anchor of a consolidated hot-shot program, committing two of the four expedite carriers' volume here in exchange for a fixed dedicated per-mile rate that strips the urgency surcharge.",
+      "Frame the relationship as shrinking by design - the expedited-freight lever assumes a large share of these hot-shots are avoidable, so negotiate against a declining-volume forecast, not last year's run-rate.",
+      "Ask for a standing dedicated-capacity agreement on the recurring OEM lanes; a hot-shot booked as planned capacity should not price like a panic call."
+    ],
+    "Midwest Hot Shot": [
+      "Nearly the same spend and overpayment as Dedicated Dispatch - put the two head to head in a single expedited bid rather than renewing either in isolation.",
+      "The gap is the urgency premium, not the route - push for a contracted per-mile rate and treat genuine same-day calls as the priced exception.",
+      "Tie any renewal to a service-level review: as plant scheduling tightens, this carrier's volume should be among the first to fall."
+    ],
+    "Priority-1 Expedited": [
+      "Carries the widest overpayment of any carrier on the book - lead the expedited bid here and use this gap as the benchmark the other hot-shot carriers must beat.",
+      "Consolidating four hot-shot carriers into one or two is the leverage; signal that this renewal decides whether Priority-1 is kept or its volume reallocated.",
+      "Separate true emergencies from routine shipments mislabeled expedited - only the former should ever pay a premium rate."
+    ],
+    "Expedite Logistics Group": [
+      "Its top three lanes carry the most concentrated expedited book you have - offer a firm volume commitment on those lanes for a fixed, surcharge-free rate.",
+      "Use that lane concentration as the wedge: contract the predictable lanes at planned-capacity pricing and competitively bid only the irregular tail.",
+      "Hold this carrier to a declining forecast - the planning fixes behind the expedite lever should pull volume out of this spend over the next two quarters."
+    ],
+    "TForce Freight": [
+      "Your largest LTL carrier by spend and by gap - anchor the LTL bid here, but only after deciding how many carriers the network actually needs; nine is the root of the gap.",
+      "No single carrier holds enough MidCon volume to price competitively today; commit to making two or three carriers primary and put real volume behind them.",
+      "Bring twelve months of lane data and demand a lane-by-lane re-rate, not an across-the-board discount off an inflated tariff base."
+    ],
+    "FedEx Freight": [
+      "One of nine near-identical LTL relationships - the renewal question is not the rate, it is whether FedEx Freight earns primary-carrier status or is consolidated out.",
+      "Pair the LTL bid with the parcel FedEx Ground relationship: a combined parcel-plus-LTL commitment is leverage a standalone LTL negotiation does not have.",
+      "Benchmark the gap against the other LTL incumbents in the same bid so every carrier sees it is being measured against the field."
+    ],
+    "Estes": [
+      "Among the lower-gap LTL carriers - a credible candidate for primary-carrier status if it sharpens its rates in a competitive bid.",
+      "Offer a firm volume step-up in exchange for fixed annual rates: concentrating today's nine-way split is the single biggest source of the savings.",
+      "Lock fuel-surcharge methodology and accessorial schedules into the contract - undefined accessorials are where re-rated LTL savings quietly leak back."
+    ],
+    "R+L Carriers": [
+      "A lower-gap, mid-size relationship - position it as a primary or secondary carrier and reward it with concentrated volume if it holds rate.",
+      "Use the regional lane mix as the basis for a lane-specific award rather than a blanket national rate.",
+      "Make any award explicitly conditional on on-time performance so consolidation never trades price for service."
+    ],
+    "ABF Freight": [
+      "Mid-tier spend with a higher-end gap - ABF needs to move on rate in the bid or its volume should shift to a designated primary carrier.",
+      "Signal plainly that the nine-carrier roster is being cut; the carriers that compete hardest this round keep MidCon's freight.",
+      "Ask for a multi-year rate hold with a capped annual general rate increase in exchange for a real volume commitment."
+    ],
+    "Saia": [
+      "Among the most competitive incumbents on gap - a natural primary-carrier candidate in a consolidated network.",
+      "Trade a concrete volume commitment for fixed rates and a capped GRI; its lower gap means it has the least room to resist.",
+      "Award by the lane groups where Saia's coverage is strongest rather than handing it the whole book."
+    ],
+    "XPO": [
+      "Smaller spend, higher gap - XPO is on the bubble: it wins volume by sharpening rates in the bid, or it is consolidated out.",
+      "Do not renew in isolation; XPO's rate should be set in the same competitive round as every other LTL incumbent.",
+      "If XPO is retained, give it a defined lane group and a volume target, not scattered overflow freight."
+    ],
+    "Averitt Express": [
+      "A smaller, lower-gap relationship - a candidate to either grow into a primary carrier or fold into one.",
+      "Averitt's Southeast strength fits the distributor lanes; consider a regional award rather than a national one.",
+      "Hold the renewal until the full LTL bid is run so Averitt's rate is set against the field, not in a vacuum."
+    ],
+    "Old Dominion": [
+      "Smallest LTL spend yet a mid-pack gap - too little volume here to command a real discount, the nine-carrier problem in miniature.",
+      "Either back Old Dominion with concentrated volume to earn primary-carrier rates, or move its freight to a carrier that already has scale with MidCon.",
+      "Its service reputation makes it a strong primary candidate if MidCon is willing to commit the volume to justify the rate."
+    ],
+    "FedEx Ground": [
+      "Parcel rates drift through annual general rate increases and accessorial creep - audit the accessorial mix before discussing base rates.",
+      "Run FedEx Ground and UPS Ground as a deliberate dual-source: the two are near-evenly split, so each can be made to bid for share.",
+      "Pair the parcel volume with the FedEx Freight LTL relationship for a combined commitment neither standalone negotiation can match."
+    ],
+    "UPS Ground": [
+      "Smallest spend on the book but the highest parcel gap - the lever is a clean dual-source bid against FedEx Ground, not a standalone renewal.",
+      "Push for a guaranteed discount tier tied to total parcel volume, and challenge every accessorial and dimensional-weight charge line by line.",
+      "Parcel is a low-effort win - modest dollars, but a tightened agreement here is quick to close and easy to police."
+    ]
+  }
+}

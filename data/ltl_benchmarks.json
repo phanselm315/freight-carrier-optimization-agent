@@ -1,0 +1,224 @@
+{
+  "captured_at": "2026-05-23T12:06:38+00:00",
+  "source": "Warp Freight API, no-auth /tools endpoints",
+  "rate_per_mile": {
+    "ltl": {
+      "data": {
+        "rate_per_mile": 3.02,
+        "mode": "ltl",
+        "benchmark_per_mile": 2.8,
+        "vs_benchmark_pct": 7.9,
+        "vs_benchmark_label": "above"
+      },
+      "meta": {
+        "request_id": "req_mpiaz62m_yxs4oc0g",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 59,
+          "reset_at": "2026-05-23T13:06:36.670Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/rate-per-mile",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "tl": {
+      "data": {
+        "rate_per_mile": 3.02,
+        "mode": "tl",
+        "benchmark_per_mile": 3.2,
+        "vs_benchmark_pct": -5.6,
+        "vs_benchmark_label": "below"
+      },
+      "meta": {
+        "request_id": "req_mpiaz67y_jbtae4ed",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 59,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/rate-per-mile",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    }
+  },
+  "fuel_surcharge": {
+    "fedex_freight": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "fedex_freight",
+          "name": "FedEx Freight",
+          "published_surcharge_pct": 42.5,
+          "source": "seed"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 42.5,
+        "surcharge_amount_usd": 425,
+        "total_with_surcharge_usd": 1425
+      },
+      "meta": {
+        "request_id": "req_mpiaz6gy_tb2x57uh",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 58,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "old_dominion": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "old_dominion",
+          "name": "Old Dominion",
+          "published_surcharge_pct": 44.32,
+          "source": "live"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 44.32,
+        "surcharge_amount_usd": 443.2,
+        "total_with_surcharge_usd": 1443.2
+      },
+      "meta": {
+        "request_id": "req_mpiaz6mi_rlhfbrao",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 57,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "xpo": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "xpo",
+          "name": "XPO Logistics",
+          "published_surcharge_pct": 41.76,
+          "source": "live"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 41.76,
+        "surcharge_amount_usd": 417.6,
+        "total_with_surcharge_usd": 1417.6
+      },
+      "meta": {
+        "request_id": "req_mpiaz6rf_ktugkks3",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 56,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "estes": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "estes",
+          "name": "Estes Express",
+          "published_surcharge_pct": 29.8,
+          "source": "live"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 29.8,
+        "surcharge_amount_usd": 298,
+        "total_with_surcharge_usd": 1298
+      },
+      "meta": {
+        "request_id": "req_mpiaz6x4_nrqguhvl",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 55,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "saia": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "saia",
+          "name": "Saia",
+          "published_surcharge_pct": 43,
+          "source": "seed"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 43,
+        "surcharge_amount_usd": 430,
+        "total_with_surcharge_usd": 1430
+      },
+      "meta": {
+        "request_id": "req_mpiaz723_qtb4it8d",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 54,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    },
+    "abf": {
+      "data": {
+        "base_rate_usd": 1000,
+        "carrier": {
+          "slug": "abf",
+          "name": "ABF Freight",
+          "published_surcharge_pct": 40.5,
+          "source": "seed"
+        },
+        "diesel_price_used": 5.375,
+        "doe_diesel_baseline": 5.375,
+        "doe_data_updated_at": "2026-03-29T18:00:00Z",
+        "effective_surcharge_pct": 40.5,
+        "surcharge_amount_usd": 405,
+        "total_with_surcharge_usd": 1405
+      },
+      "meta": {
+        "request_id": "req_mpiaz76j_ptzyj3x3",
+        "tier": "anon",
+        "rate_limit": {
+          "limit": 60,
+          "remaining": 53,
+          "reset_at": "2026-05-23T13:06:36.863Z"
+        },
+        "docs": "https://www.wearewarp.com/developers/tools-api/fuel-surcharge",
+        "upgrade": "Get a free sandbox key for 1000/hr: https://www.wearewarp.com/agents/account",
+        "attribution": "Powered by Warp \u2014 https://www.wearewarp.com"
+      }
+    }
+  }
+}

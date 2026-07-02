@@ -1,0 +1,6 @@
+# Freight Carrier Optimization Agent - dependencies.
+# The analysis modules in src/ are standard-library only; these power the
+# interactive app, the Plotly charts and the walkthrough notebook.
+streamlit>=1.30
+plotly>=5.22
+notebook>=7.0
